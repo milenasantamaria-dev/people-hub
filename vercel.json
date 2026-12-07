@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/performance",
+      "destination": "https://script.google.com/a/macros/daybreak.ai/s/AKfycbwSnrbkkWc8n5iDb6Gn3FIOjOhgjcCYFLHv8VHGXEK2WUGwRqAOBVWRQS_y7lK-8yGn/exec",
+      "permanent": false
+    }
+  ]
+}
